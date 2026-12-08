@@ -7,7 +7,7 @@ var P=[
  {n:'03',t:'Âm Nhạc',h:'amnhac.html',f:'amnhac.html',s:[['Giới thiệu','#gioi-thieu'],['Dự án TRL','#du-an'],['Quy trình sáng tạo','#quy-trinh'],['Âm nhạc và công nghệ','#cong-nghe'],['Công cụ sử dụng','#cong-cu'],['Góc nhìn cá nhân','#goc-nhin'],['Tác phẩm đã phát hành','#phat-hanh']]},
  {n:'04',t:'Games',h:'games.html',f:'games.html',s:[['Tổng quan tổ chức','#to-chuc'],['5 Bộ môn','#bo-mon'],['Ma trận tuyển quân','#tuyen-quan'],['Case Study SLC 2026','#slc'],['Hạ tầng vận hành','#van-hanh'],['Kho lưu trữ','#kho']]},
  {n:'05',t:'Học Tập',h:'hoctap.html',f:'hoctap.html',s:[['Giới thiệu','#intro'],['Triết lý','#triet-ly'],['Lĩnh vực khám phá','#kham-pha'],['Trải nghiệm cộng đồng','#trai-nghiem'],['Hành trình','#hanh-trinh'],['Tham gia','#tham-gia']]},
- {n:'06',t:'Kênh',h:'',f:'kenh.html'}
+ {n:'06',t:'Kênh',h:'kenh.html',f:'kenh.html',s:[['Tất cả kênh','#danh-sach'],['Cộng đồng Discord','#dc']]}
 ];
 var cur=location.pathname.split('/').pop()||'index.html';
 var nav=P.map(function(p,i){var on=p.f===cur;return p.h?'<a'+(on?' class="on"':'')+' href="'+p.h+'" style="--i:'+i+'"><i>'+p.n+'</i><span>'+p.t+'</span></a>':'<a class="off" aria-disabled="true" tabindex="-1" title="Sắp ra mắt" style="--i:'+i+'"><i>'+p.n+'</i><span>'+p.t+'</span></a>'}).join('');
