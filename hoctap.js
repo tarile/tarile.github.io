@@ -85,7 +85,7 @@ M(function(){
 M(function(){
  var cv=$('htSph');if(!cv)return;
  var c=cv.getContext('2d'),W=0,H=0,dpr=1,ry=.7,rx=-.32,vy=.004,vyT=.004,rxT=-.32,vis=false,raf=0,last=0,t=0,
- NV='13,27,42',CB='29,78,216',
+ NV='244,243,239',CB='96,140,255',
  ND=[['EDUCATION',24,-75],['RESEARCH',50,15],['CAREER',-8,70],['GAMING',-38,-25],['GROWTH',12,155],['IDEAS',-52,105]];
  function P3(x,y,z,R){var x1=x*Math.cos(ry)+z*Math.sin(ry),z1=-x*Math.sin(ry)+z*Math.cos(ry),y1=y*Math.cos(rx)-z1*Math.sin(rx),z2=y*Math.sin(rx)+z1*Math.cos(rx);return[W/2+x1*R,H/2-y1*R,z2]}
  function LL(lat,lon,R){var la=lat*Math.PI/180,lo=lon*Math.PI/180;return P3(Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo),R)}
@@ -99,7 +99,7 @@ M(function(){
   /* vĩ tuyến + kinh tuyến */
   for(la=-75;la<=75;la+=15){pts=[];for(lo=0;lo<=360;lo+=6)pts.push(LL(la,lo,R));poly(pts,fr,bk)}
   for(lo=0;lo<360;lo+=15){pts=[];for(la=-90;la<=90;la+=6)pts.push(LL(la,lo,R));poly(pts,fr,bk)}
-  stroke(bk,'rgba('+NV+',.1)',1);stroke(fr,'rgba('+NV+',.42)',1);
+  stroke(bk,'rgba('+NV+',.08)',1);stroke(fr,'rgba('+NV+',.34)',1);
   /* vành đai quỹ đạo nghiêng + vệ tinh Cobalt */
   var orb=[],tilt=.5,a;
   for(a=0;a<=360;a+=4){var r=a*Math.PI/180;orb.push(P3(Math.cos(r)*1.34,Math.sin(r)*.5,Math.sin(r)*1.34*Math.cos(tilt)*.86,R))}
@@ -118,7 +118,7 @@ M(function(){
    if(n.z>.12){var left=n.x<W/2,tx=n.x+(left?-18:18),w=c.measureText(n.n).width;
     c.strokeStyle='rgba('+NV+',.5)';c.beginPath();c.moveTo(n.x,n.y);c.lineTo(n.x+(left?-12:12),n.y);c.stroke();
     c.fillStyle='rgba(244,243,239,.92)';c.fillRect(left?tx-w-6:tx-4,n.y-9,w+10,18);
-    c.fillStyle='rgb('+NV+')';c.textAlign=left?'right':'left';c.fillText(n.n,tx,n.y+.5)}})}
+    c.fillStyle='#0D1B2A';c.textAlign=left?'right':'left';c.fillText(n.n,tx,n.y+.5)}})}
  function loop(n){raf=requestAnimationFrame(loop);var dt=Math.min((n-last)/1000||0,.05);last=n;if(vis&&!document.hidden)draw(dt)}
  var host=cv.parentNode;
  if(FINE)host.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;vyT=.004+px*.022;rxT=-.32+py*.7});

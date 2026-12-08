@@ -187,3 +187,65 @@ body.ht footer{background:var(--nv);color:rgba(244,243,239,.55);border-top:1px s
  .ht-st{position:relative;top:auto;margin-bottom:22px;transform:none}.st-art line{stroke-dashoffset:0}.st-art circle{transform:scale(1)}
  .ht-big .sw{color:var(--nv)}.ht-join .ht-big .sw{color:var(--iv)}
 }
+
+
+/* ===== v2: COLOR BLOCKING 60 · 30 · 10 =====
+   Giấy ngà #EAE7DF (hero · giới thiệu · lĩnh vực) / Navy #0D1B2A (triết lý · trải nghiệm · hành trình) / Cobalt #1D4ED8 (kêu gọi tham gia) */
+:root{--pp:#EAE7DF;--pc:#DFDCD2}
+html{background:var(--pp)}
+body.ht{background:var(--pp)}
+/* Navbar: khớp các trang khác (body.ht đặt line-height 1.75 làm menu bị cao hơn) */
+#hd,.sb{line-height:normal}
+.ht .sbf p{margin:0 0 4px}
+/* hạt nhiễu giấy in 5%, không bắt chuột */
+body.ht::before{content:"";position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.05;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* 01 hero: khung navy chứa quả cầu + đổ bóng cứng Cobalt */
+.ht-hero{border-bottom:1.5px solid var(--nv)}
+.ht-hero-r{margin-right:12px;padding:26px 26px 48px;background:var(--nv);border:1.5px solid var(--nv);border-radius:16px;box-shadow:12px 12px 0 var(--cb);transition:transform .45s var(--ez),box-shadow .45s var(--ez)}
+.ht-hero-r:hover{transform:translate(-4px,-4px);box-shadow:16px 16px 0 var(--cb)}
+.ht-cap{bottom:18px;color:rgba(244,243,239,.62)}
+.ht-about{background:var(--pc)}
+/* mảng NAVY (triết lý · trải nghiệm · hành trình) */
+.ht-nv,.ht-join{color:var(--iv)}
+.ht-nv{background:var(--nv);border-top:1px solid rgba(244,243,239,.12)}
+.ht-phi{background:linear-gradient(180deg,var(--pc) 0,var(--nv) 180px)}
+.ht-nv .ht-k{color:rgba(244,243,239,.66)}
+.ht-nv .ht-sub{color:var(--cl)}
+.ht-nv .ch i::after{color:var(--cl)}
+.ht-nv .ht-big .sw{color:rgba(244,243,239,.18)}.ht-nv .ht-big .sw.on{color:var(--iv)}.ht-nv .ht-big .sw.on:nth-child(3n){color:var(--cl)}
+.ht-nv .ht-3c{border-top-color:rgba(244,243,239,.4)}.ht-nv .ht-3c article+article{border-left-color:rgba(244,243,239,.16)}
+.ht-nv .ht-3c small{color:var(--cl)}.ht-nv .ht-3c p{color:rgba(244,243,239,.72)}
+.ht-nv .ht-note{color:var(--iv);border-left-color:var(--cl)}.ht-nv .ht-q{border-left-color:var(--cl)}
+.ht-nv .ld,.ht-nv .ld li{border-color:rgba(244,243,239,.3)}
+.ht-nv .ld li::after{background:var(--cl)}.ht-nv .ld b{color:var(--cl)}.ht-nv .ld em{color:rgba(244,243,239,.55)}
+/* 03 bento 2 tông: 2 ô lớn navy, 4 ô nhỏ giấy; rê chuột nở Cobalt */
+.bn{background:var(--pc)}
+.bn.s5,.bn.s7{background:var(--nv);color:var(--iv)}
+.bn.s5 small,.bn.s7 small{color:var(--cl)}.bn.s5 p,.bn.s7 p{color:rgba(244,243,239,.72)}.bn.s5 .ic,.bn.s7 .ic{stroke:var(--cl)}
+.bn::before{background:var(--cb)}
+.bn:hover,.bn.s5:hover,.bn.s7:hover{color:var(--iv)}
+.bn:hover small,.bn.s5:hover small,.bn.s7:hover small{color:rgba(244,243,239,.9)}
+.bn:hover p,.bn.s5:hover p,.bn.s7:hover p{color:rgba(244,243,239,.9)}
+.bn:hover .ic,.bn.s5:hover .ic,.bn.s7:hover .ic{stroke:var(--iv)}
+/* 05 thẻ bước: ngà nổi trên nền navy, số thứ tự Cobalt */
+.ht-st{border:1.5px solid rgba(244,243,239,.22);box-shadow:0 -14px 34px rgba(0,0,0,.4)}
+.v1,.v2,.v3,.v4,.v5{background:var(--iv);color:var(--nv);--vc:#0D1B2A}
+.ht-st small,.v2 small,.v3 small,.v5 small{color:var(--cb);opacity:1}
+.ht-st::before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:var(--cb)}
+.ht-st .st-art circle{fill:var(--cb)}
+.pips i{background:var(--cb)}
+/* 06 kêu gọi: Cobalt toàn khối, nút navy */
+.ht-join{background:var(--cb);border-top:0}
+.ht-join .ht-k{color:rgba(244,243,239,.82)}.ht-join .ht-k b{background:var(--nv)}
+.ht-join .ch i::after{color:var(--nv)}
+.ht-join .ht-big .sw{color:rgba(244,243,239,.28)}.ht-join .ht-big .sw.on{color:var(--iv)}.ht-join .ht-big .sw.on:nth-child(3n){color:var(--nv)}
+.ht-join .ht-prose p{color:rgba(244,243,239,.92)}
+.ht-join .ht-btn.lg{background:var(--nv);color:var(--iv)}.ht-join .ht-btn.lg::before{background:var(--iv)}
+.ht-join .ht-btn.lg:hover,.ht-join .ht-btn.lg:focus-visible{color:var(--nv)}.ht-join .ht-btn:focus-visible{outline-color:var(--iv)}
+.ht-join .ring text{fill:var(--iv)}.ht-join .ht-msg,.ht-join .ht-sig{color:var(--iv)}
+.ht-join .ht-sign{-webkit-text-stroke-color:rgba(244,243,239,.6)}
+/* con trỏ: ngà trên nền tối / Cobalt */
+.ht-dot.on-dark{background:var(--iv)}.ht-ring.on-dark{border-color:var(--iv)}.ht-ring.hot.on-dark{background:rgba(244,243,239,.14)}
+@media(max-width:900px){.ht-hero-r{box-shadow:8px 8px 0 var(--cb);padding:18px 18px 44px}.ht-hero-r:hover{transform:none;box-shadow:8px 8px 0 var(--cb)}}
+.ht-st .st-art circle.rg{fill:none}
+.bn.s5{border-right-color:rgba(244,243,239,.28)}
