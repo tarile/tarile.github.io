@@ -166,20 +166,11 @@ M(function(){
    var top=parseFloat(getComputedStyle(c).top)||100,d=nx.getBoundingClientRect().top-(top+22),h=c.offsetHeight||400,k=clamp(1-d/h,0,1);
    c.style.setProperty('--s',(1-k*.05).toFixed(4));c.style.setProperty('--v',(k*.45).toFixed(3))})})});
 
-/* ====== 6. THANH TIẾN TRÌNH + CON TRỎ COBALT ====== */
+/* ====== 6. THANH TIẾN TRÌNH (dùng con trỏ chuột mặc định) ====== */
 M(function(){
  var pg=$('htPg');
  ticks.push(function(){var h=document.documentElement.scrollHeight-innerHeight;if(pg)pg.style.transform='scaleX('+(h>0?clamp(scrollY/h,0,1):0)+')'});
- if(!FINE)return;
- document.documentElement.classList.add('fine');
- var dot=$('htDot'),ring=$('htRing'),mx=-100,my=-100,rx=-100,ry=-100;
- addEventListener('pointermove',function(e){
-  mx=e.clientX;my=e.clientY;var t=e.target,hot=!!(t.closest&&t.closest('a,button,.bn,[data-mag]')),dk=!!(t.closest&&t.closest('[data-dark],#hd,.sb'));
-  dot.classList.toggle('hot',hot);ring.classList.toggle('hot',hot);dot.classList.toggle('on-dark',dk);ring.classList.toggle('on-dark',dk);ring._s=hot?1.7:1});
- ticks.push(function(dt){
-  rx+=(mx-rx)*Math.min(1,dt*14);ry+=(my-ry)*Math.min(1,dt*14);
-  dot.style.transform='translate3d('+mx+'px,'+my+'px,0)';
-  ring.style.transform='translate3d('+rx+'px,'+ry+'px,0) scale('+(ring._s||1)+')'})});
+});
 
 /* ====== 7. NÚT DISCORD ====== */
 M(function(){
