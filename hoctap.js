@@ -3,7 +3,7 @@
    bento "từ tính" + vùng sáng nở từ điểm chạm, thẻ xếp lớp khi cuộn, đồ thị nút tự vẽ, con trỏ Cobalt, nút Discord có vòng chữ. */
 (function(){
 /* ====== CẤU HÌNH: dán link Discord của bạn vào đây ====== */
-var DISCORD_URL='';
+var DISCORD_URL='https://discord.gg/JXh2vYYFy6';
 
 var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,
  FINE=!!(window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches)&&!RM,
