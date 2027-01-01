@@ -819,3 +819,7 @@ body.uz::after{content:"";position:fixed;inset:-50%;z-index:60;pointer-events:no
  box-shadow:0 -12px 40px -14px var(--mc),0 18px 50px -20px rgba(214,120,50,.38),inset 0 1px 0 rgba(255,210,160,.5),inset 0 0 44px rgba(214,120,50,.14)}
 @keyframes pdFoil{0%{background-position:0 0,0% 0%,0 0,0 0}100%{background-position:0 0,100% 100%,0 0,0 0}}
 @media(prefers-reduced-motion:reduce){.pd.p1,.pd.p2,.pd.p3{animation:none}}
+
+/* Vé giải đấu: web giải đấu chưa mở, nút tạm khoá (không có link, không bấm được) */
+#tkt .tk-soon{display:block;margin-top:8px;font-size:.88rem;color:#FFB454}
+#tkt .tk-btn.is-off{pointer-events:none;cursor:not-allowed;user-select:none;filter:grayscale(.9) brightness(.62)}
