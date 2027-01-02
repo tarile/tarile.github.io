@@ -857,3 +857,60 @@ body.uz::after{content:"";position:fixed;inset:-50%;z-index:60;pointer-events:no
 .lbd .rw.ry>span:first-child{color:#6EE7B7;text-shadow:0 0 10px rgba(16,185,129,.9)}
 .lbd .rw.sg>span:first-child{color:#93C5FD;text-shadow:0 0 10px rgba(59,130,246,.85)}
 @media(prefers-reduced-motion:reduce){.tg.pt,.tg.pt::after,.tg.ry,.tg.ry::after,.tg.sg,.tg.sg::after{animation:none!important}}
+
+
+/* ===== MÀU MỚI: hạng 1 ĐỎ BẠCH KIM · hạng 2 XANH TÍM · hạng 3 VÀNG CAM · ROYAL ĐỎ ===== */
+/* -- huy hiệu hạng 1: đỏ bạch kim */
+.m1{--cg:radial-gradient(circle at 30% 26%,#FFFFFF,#FFC4CE 20%,#FF2D4A 52%,#8A0016 100%);--cl:rgba(255,40,70,.95);--sk:#FFC4CE}
+.m1::before{color:#FFEAEE;text-shadow:0 0 10px #FF2D4A,0 0 24px #FF0033,0 0 3px #fff}
+.m1 .mr.a{border-top-color:#FFE3E8;border-bottom-color:#FF1744;box-shadow:0 0 16px rgba(255,40,70,.7)}
+.m1 .mr.b{border-color:#FFE3E8}
+.m1 .mr.c{background:repeating-conic-gradient(from 0deg,rgba(255,70,95,.65) 0 4deg,transparent 4deg 22deg)}
+.m1 .mc{animation:mdRed 2s ease-in-out infinite alternate}
+.m1 .mn{color:#fff;text-shadow:0 1px 3px rgba(90,0,16,.85),0 0 8px rgba(255,255,255,.55)}
+/* -- huy hiệu hạng 2: xanh tím rực */
+.m2{--cg:linear-gradient(135deg,#EDE8FF,#9B8BFF 42%,#4B2BFF 100%);--cl:rgba(112,82,255,.95);--sk:#D6CEFF}
+.m2 .mr.a{background:repeating-conic-gradient(#A89BFF 0 2deg,transparent 2deg 12deg)}
+.m2 .mr.b{border-color:rgba(206,196,255,.7)}
+.m2 .mr.c{background:conic-gradient(from 0deg,transparent 0 70%,rgba(124,92,255,.95) 92%,#fff 100%)}
+.m2 .mc{animation:mdVio 3s ease-in-out infinite alternate}
+.m2 .mn{color:#fff;text-shadow:0 1px 3px rgba(20,8,110,.9),0 0 8px rgba(255,255,255,.4)}
+/* -- huy hiệu hạng 3: vàng cam */
+.m3{--cg:linear-gradient(135deg,#FFF5B5,#FFC21A 45%,#FF7A00 100%);--cl:rgba(255,170,0,.95);--sk:#FFE08A}
+.m3 .mr.a,.m3 .mr.b{border-color:rgba(255,196,40,.85)}
+.m3 .mr.c{background:radial-gradient(circle,transparent 52%,rgba(255,176,0,.6) 66%,transparent 76%)}
+.m3 .mc{animation:mdAmber 2.4s ease-in-out infinite alternate}
+@keyframes mdRed{from{filter:drop-shadow(0 0 8px rgba(255,40,70,.6))}to{filter:drop-shadow(0 0 26px rgba(255,60,90,1))}}
+@keyframes mdVio{from{filter:drop-shadow(0 0 8px rgba(112,82,255,.55))}to{filter:drop-shadow(0 0 24px rgba(150,125,255,1))}}
+@keyframes mdAmber{from{filter:drop-shadow(0 0 7px rgba(255,170,0,.5))}to{filter:drop-shadow(0 0 22px rgba(255,190,30,1))}}
+/* -- nền bục */
+.pd.p1{background-image:radial-gradient(120% 70% at 50% 0%,rgba(255,80,105,.6),transparent 62%),
+ linear-gradient(115deg,transparent 28%,rgba(255,255,255,.3) 45%,rgba(255,70,95,.32) 53%,transparent 68%),
+ repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 10px),
+ linear-gradient(180deg,rgba(255,45,74,.42) 0%,rgba(158,10,38,.46) 55%,rgba(52,4,16,.68) 100%);
+ box-shadow:0 -12px 40px -12px var(--mc),0 18px 54px -18px rgba(255,40,70,.6),inset 0 1px 0 rgba(255,255,255,.75),inset 0 0 48px rgba(255,50,80,.2)}
+.pd.p1::before{background:linear-gradient(0deg,rgba(255,40,70,.34),rgba(255,255,255,.06) 50%,transparent 88%)}
+.pd.p2{background-image:radial-gradient(120% 70% at 50% 0%,rgba(150,128,255,.58),transparent 62%),
+ linear-gradient(115deg,transparent 30%,rgba(225,218,255,.24) 46%,rgba(110,80,255,.32) 52%,transparent 68%),
+ repeating-linear-gradient(115deg,rgba(255,255,255,.04) 0 2px,transparent 2px 10px),
+ linear-gradient(180deg,rgba(100,72,255,.4) 0%,rgba(52,28,190,.46) 55%,rgba(14,8,72,.68) 100%);
+ box-shadow:0 -12px 40px -12px var(--mc),0 18px 54px -18px rgba(110,80,255,.55),inset 0 1px 0 rgba(220,212,255,.65),inset 0 0 48px rgba(120,90,255,.2)}
+.pd.p3{background-image:radial-gradient(120% 70% at 50% 0%,rgba(255,205,70,.56),transparent 62%),
+ linear-gradient(115deg,transparent 30%,rgba(255,240,180,.24) 46%,rgba(255,165,0,.32) 52%,transparent 68%),
+ repeating-linear-gradient(115deg,rgba(255,255,255,.04) 0 2px,transparent 2px 10px),
+ linear-gradient(180deg,rgba(255,176,20,.4) 0%,rgba(196,104,0,.46) 55%,rgba(62,30,0,.66) 100%);
+ box-shadow:0 -12px 40px -12px var(--mc),0 18px 54px -18px rgba(255,160,0,.5),inset 0 1px 0 rgba(255,236,170,.65),inset 0 0 48px rgba(255,170,0,.18)}
+/* -- chữ tên + danh dự trên bục theo màu từng hạng */
+.pd.elite.p1 .pd-n,.pd.elite.p1 .pd-h i{background:linear-gradient(90deg,#FFFFFF 0%,#FFC2CC 25%,#FF4D6A 50%,#FFFFFF 75%,#FF2D4A 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 10px rgba(255,50,80,.6))}
+.pd.elite.p2 .pd-n,.pd.elite.p2 .pd-h i{background:linear-gradient(90deg,#FFFFFF 0%,#D2C9FF 30%,#8F7DFF 55%,#FFFFFF 80%,#7C5CFF 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 10px rgba(124,92,255,.65))}
+.pd.elite.p3 .pd-n,.pd.elite.p3 .pd-h i{background:linear-gradient(90deg,#FFF6C8 0%,#FFD23F 35%,#FF9A1F 65%,#FFF6C8 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 10px rgba(255,170,0,.6))}
+/* -- PLATINUM luôn nổi trên bục đỏ: viền tối + hào quang trắng, to hơn một chút */
+.pd .tg.pt{padding:4px 13px;font-size:.7rem;box-shadow:0 0 0 2px rgba(8,10,16,.9),0 0 18px rgba(255,255,255,.95),0 0 34px rgba(255,255,255,.45),inset 0 0 6px rgba(255,255,255,.9)}
+/* -- ROYAL: đỏ rực */
+.tg.ry{text-shadow:0 1px 4px #3b0008,0 0 9px rgba(255,90,110,.95);border-color:#FF8A9A;background:linear-gradient(110deg,#8A0010,#FF1E3C 30%,#FFB3BD 50%,#FF1E3C 70%,#8A0010) 0 0/220% 100%;animation:tgSheen 2.2s linear infinite,tgGlowRed 1.5s ease-in-out infinite alternate}
+@keyframes tgGlowRed{from{box-shadow:0 0 10px rgba(255,30,60,.6)}to{box-shadow:0 0 28px rgba(255,60,90,1),0 0 6px rgba(255,190,200,.9) inset}}
+.lbd .rw.ry{border-left-color:#FF1E3C;background:linear-gradient(90deg,rgba(255,30,60,.3),#0e1016 55%)}
+.lbd .rw.ry::before{background:#FF4D66;box-shadow:0 0 14px 2px rgba(255,50,80,.95)}
+.lbd .rw.ry .nt,.lbd .rw.ry .hn{background:linear-gradient(90deg,#FF1E3C,#FFD9DE 40%,#FF5470 70%,#FF1E3C);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 7px rgba(255,60,90,.75))}
+.lbd .rw.ry>span:first-child{color:#FF8A9B!important;text-shadow:0 0 10px rgba(255,30,60,.95)!important}
+@media(prefers-reduced-motion:reduce){.tg.ry,.m1 .mc,.m2 .mc,.m3 .mc{animation:none!important}}
