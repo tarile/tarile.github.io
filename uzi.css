@@ -914,3 +914,46 @@ body.uz::after{content:"";position:fixed;inset:-50%;z-index:60;pointer-events:no
 .lbd .rw.ry .nt,.lbd .rw.ry .hn{background:linear-gradient(90deg,#FF1E3C,#FFD9DE 40%,#FF5470 70%,#FF1E3C);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 7px rgba(255,60,90,.75))}
 .lbd .rw.ry>span:first-child{color:#FF8A9B!important;text-shadow:0 0 10px rgba(255,30,60,.95)!important}
 @media(prefers-reduced-motion:reduce){.tg.ry,.m1 .mc,.m2 .mc,.m3 .mc{animation:none!important}}
+
+
+/* ===== V3: bỏ nền sọc chéo; hạng 1 = XANH · ĐEN · BẠCH KIM; thay hoa văn bằng các quầng sáng trôi chậm ===== */
+/* huy hiệu hạng 1 */
+.m1{--cg:radial-gradient(circle at 30% 26%,#FFFFFF,#D3E3FF 22%,#3A78FF 54%,#05081A 100%);--cl:rgba(90,150,255,.95);--sk:#D3E3FF}
+.m1::before{color:#F4F8FF;text-shadow:0 0 10px #4D8DFF,0 0 24px #1B4DFF,0 0 3px #fff}
+.m1 .mr.a{border-top-color:#FFFFFF;border-bottom-color:#2D6BFF;box-shadow:0 0 16px rgba(80,140,255,.75)}
+.m1 .mr.b{border-color:#D3E3FF}
+.m1 .mr.c{background:repeating-conic-gradient(from 0deg,rgba(130,178,255,.65) 0 4deg,transparent 4deg 22deg)}
+.m1 .mc{animation:mdBlue 2s ease-in-out infinite alternate}
+.m1 .mn{color:#fff;text-shadow:0 1px 3px rgba(2,6,30,.9),0 0 9px rgba(255,255,255,.6)}
+@keyframes mdBlue{from{filter:drop-shadow(0 0 8px rgba(70,130,255,.6))}to{filter:drop-shadow(0 0 26px rgba(150,195,255,1))}}
+/* nền bục: 5 lớp, không còn sọc; 2 quầng sáng trôi + vệt ánh kim */
+.pd.p1,.pd.p2,.pd.p3{background-size:100% 100%,300% 300%,230% 230%,230% 230%,100% 100%}
+.pd.p2,.pd.p3{animation:pdFoil2 14s ease-in-out infinite alternate}
+.pd.p1{animation:lbFloat 4.5s ease-in-out infinite,pdFoil2 14s ease-in-out infinite alternate}
+@keyframes pdFoil2{0%{background-position:0 0,0% 0%,0% 0%,100% 100%,0 0}100%{background-position:0 0,100% 100%,100% 100%,0% 0%,0 0}}
+.pd.p1{border-top-color:#E4EDFF;
+ background-image:radial-gradient(120% 60% at 50% 0%,rgba(110,165,255,.5),transparent 60%),
+ linear-gradient(115deg,transparent 32%,rgba(255,255,255,.2) 46%,rgba(90,150,255,.2) 53%,transparent 64%),
+ radial-gradient(circle at 30% 30%,rgba(255,255,255,.2),transparent 20%),
+ radial-gradient(circle at 70% 62%,rgba(60,120,255,.34),transparent 24%),
+ linear-gradient(180deg,rgba(34,86,230,.6) 0%,rgba(6,12,40,.9) 40%,rgba(1,2,6,.99) 100%);
+ box-shadow:0 -12px 40px -12px var(--mc),0 18px 54px -18px rgba(70,130,255,.65),inset 0 1px 0 rgba(255,255,255,.85),inset 0 0 48px rgba(90,150,255,.2)}
+.pd.p1::before{background:linear-gradient(180deg,rgba(150,195,255,.24),rgba(60,120,255,.08) 45%,transparent 70%)}
+.pd.p2{background-image:radial-gradient(120% 70% at 50% 0%,rgba(150,128,255,.58),transparent 62%),
+ linear-gradient(115deg,transparent 30%,rgba(225,218,255,.26) 46%,rgba(110,80,255,.32) 52%,transparent 68%),
+ radial-gradient(circle at 28% 32%,rgba(235,228,255,.22),transparent 22%),
+ radial-gradient(circle at 72% 64%,rgba(130,96,255,.36),transparent 26%),
+ linear-gradient(180deg,rgba(100,72,255,.42) 0%,rgba(52,28,190,.48) 55%,rgba(14,8,72,.7) 100%)}
+.pd.p3{background-image:radial-gradient(120% 70% at 50% 0%,rgba(255,205,70,.56),transparent 62%),
+ linear-gradient(115deg,transparent 30%,rgba(255,240,180,.26) 46%,rgba(255,165,0,.32) 52%,transparent 68%),
+ radial-gradient(circle at 28% 32%,rgba(255,244,190,.24),transparent 22%),
+ radial-gradient(circle at 72% 64%,rgba(255,170,0,.34),transparent 26%),
+ linear-gradient(180deg,rgba(255,176,20,.42) 0%,rgba(196,104,0,.48) 55%,rgba(62,30,0,.68) 100%)}
+/* chữ hạng 1: trắng bạch kim → xanh */
+.pd.elite.p1 .pd-n,.pd.elite.p1 .pd-h i{background:linear-gradient(90deg,#FFFFFF 0%,#D3E3FF 28%,#5B93FF 52%,#FFFFFF 76%,#3A78FF 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 10px rgba(80,140,255,.7))}
+/* PLATINUM trên bục xanh đen: thêm quầng xanh cho rõ */
+.pd .tg.pt{box-shadow:0 0 0 2px rgba(5,8,18,.92),0 0 18px rgba(255,255,255,.95),0 0 34px rgba(110,165,255,.6),inset 0 0 6px rgba(255,255,255,.9)}
+@media(prefers-reduced-motion:reduce){.pd.p2,.pd.p3,.m1 .mc{animation:none!important}.pd.p1{animation:none!important}}
+/* hạng 1: vệt sáng dịu hơn để giữ được mảng đen sâu */
+.pd.p1::after{background:linear-gradient(100deg,transparent,rgba(255,255,255,.09),transparent)}
+.pd.p1{background-blend-mode:normal}
