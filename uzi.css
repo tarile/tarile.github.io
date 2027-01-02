@@ -835,24 +835,25 @@ body.uz::after{content:"";position:fixed;inset:-50%;z-index:60;pointer-events:no
 /* ===== 3 hạng mới: PLATINUM (bạch kim) · ROYAL (cam rực) · SIGNATURE (xanh dương lung linh) ===== */
 .tg.pt{overflow:hidden;padding:3px 10px;color:#0b1220;-webkit-text-fill-color:#0b1220;border:1px solid #fff;background:linear-gradient(110deg,#cbd5e1 0,#fff 30%,#e2e8f0 50%,#fff 70%,#94a3b8 100%) 0 0/220% 100%;box-shadow:0 0 14px rgba(255,255,255,.75),inset 0 0 6px rgba(255,255,255,.9);animation:tgSheen 2.6s linear infinite}
 .tg.pt::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:30%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.95),transparent);transform:skewX(-20deg);animation:tgSweep 2.2s ease-in-out infinite}
-.tg.ry{color:#fff;-webkit-text-fill-color:#fff;text-shadow:0 1px 4px #7c1d00;border:1px solid #ffb56b;background:linear-gradient(90deg,#ea4a00,#ff8a00,#ffb000,#ff8a00,#ea4a00) 0 0/200% 100%;animation:tgSheen 1.8s linear infinite,tgGlowR 1.6s ease-in-out infinite alternate}
+.tg.ry{overflow:hidden;padding:3px 10px;color:#fff;-webkit-text-fill-color:#fff;text-shadow:0 1px 4px #022c22,0 0 8px rgba(110,231,183,.9);border:1px solid #6ee7b7;background:linear-gradient(110deg,#047857,#10b981 30%,#a7f3d0 50%,#10b981 70%,#047857) 0 0/220% 100%;animation:tgSheen 2.2s linear infinite,tgGlowR 1.6s ease-in-out infinite alternate}
+.tg.ry::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:28%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-20deg);animation:tgSweep 2.4s ease-in-out infinite}
 .tg.sg{color:#fff;-webkit-text-fill-color:#fff;text-shadow:0 0 8px #93c5fd;border:1px solid #93c5fd;background:linear-gradient(110deg,#1e3a8a,#2563eb 35%,#60a5fa 50%,#2563eb 65%,#1e3a8a) 0 0/250% 100%;box-shadow:0 0 16px rgba(59,130,246,.85);animation:tgSheen 2.4s linear infinite}
 .tg.sg::after{content:"✦";position:absolute;right:3px;top:-3px;font-size:.62rem;line-height:1;color:#fff;-webkit-text-fill-color:#fff;animation:tgTw 1.4s ease-in-out infinite}
 @keyframes tgSheen{to{background-position:220% 0}}
 @keyframes tgSweep{0%{left:-40%}60%,100%{left:140%}}
-@keyframes tgGlowR{from{box-shadow:0 0 10px rgba(255,106,0,.6)}to{box-shadow:0 0 24px rgba(255,150,0,1)}}
+@keyframes tgGlowR{from{box-shadow:0 0 10px rgba(16,185,129,.6)}to{box-shadow:0 0 26px rgba(52,211,153,1),0 0 6px rgba(167,243,208,.9) inset}}
 @keyframes tgTw{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.25)}}
 /* hàng trong bảng */
 .lbd .rw.pt{border-left-color:#F1F5F9;background:linear-gradient(90deg,rgba(241,245,249,.18),#0e1016 55%)}
-.lbd .rw.ry{border-left-color:#FF7A00;background:linear-gradient(90deg,rgba(255,110,0,.24),#0e1016 55%)}
+.lbd .rw.ry{border-left-color:#10B981;background:linear-gradient(90deg,rgba(16,185,129,.26),#0e1016 55%)}
 .lbd .rw.sg{border-left-color:#3B82F6;background:linear-gradient(90deg,rgba(59,130,246,.24),#0e1016 55%)}
 .lbd .rw.pt::before{background:#F1F5F9;box-shadow:0 0 14px 2px rgba(255,255,255,.7)}
-.lbd .rw.ry::before{background:#FF7A00;box-shadow:0 0 14px 2px rgba(255,122,0,.85)}
+.lbd .rw.ry::before{background:#34D399;box-shadow:0 0 14px 2px rgba(52,211,153,.9)}
 .lbd .rw.sg::before{background:#3B82F6;box-shadow:0 0 14px 2px rgba(59,130,246,.85)}
 .lbd .rw.pt .nt,.lbd .rw.pt .hn{background:linear-gradient(90deg,#fff,#cbd5e1 35%,#fff 60%,#e0f2fe);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 6px rgba(255,255,255,.5))}
-.lbd .rw.ry .nt,.lbd .rw.ry .hn{background:linear-gradient(90deg,#FF5A00,#FFD08A 40%,#FF8A00 70%,#FF5A00);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 7px rgba(255,122,0,.6))}
+.lbd .rw.ry .nt,.lbd .rw.ry .hn{background:linear-gradient(90deg,#10B981,#D1FAE5 40%,#34D399 70%,#10B981);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 7px rgba(52,211,153,.7))}
 .lbd .rw.sg .nt,.lbd .rw.sg .hn{background:linear-gradient(90deg,#3B82F6,#BFDBFE 40%,#60A5FA 70%,#3B82F6);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 7px rgba(96,165,250,.65))}
 .lbd .rw.pt>span:first-child{color:#fff;text-shadow:0 0 10px rgba(255,255,255,.7)}
-.lbd .rw.ry>span:first-child{color:#FFA24D;text-shadow:0 0 10px rgba(255,122,0,.8)}
+.lbd .rw.ry>span:first-child{color:#6EE7B7;text-shadow:0 0 10px rgba(16,185,129,.9)}
 .lbd .rw.sg>span:first-child{color:#93C5FD;text-shadow:0 0 10px rgba(59,130,246,.85)}
-@media(prefers-reduced-motion:reduce){.tg.pt,.tg.pt::after,.tg.ry,.tg.sg,.tg.sg::after{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.tg.pt,.tg.pt::after,.tg.ry,.tg.ry::after,.tg.sg,.tg.sg::after{animation:none!important}}
