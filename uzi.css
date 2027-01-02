@@ -825,12 +825,11 @@ body.uz::after{content:"";position:fixed;inset:-50%;z-index:60;pointer-events:no
 #tkt .tk-btn.is-off{pointer-events:none;cursor:not-allowed;user-select:none;filter:grayscale(.9) brightness(.62)}
 
 /* ===== Bảng xếp hạng: 5 cột Danh Dự (FF / LQ / PUBG / PTG / FCVN) ===== */
-.lbd,.rw.h{max-width:1180px}
-@media(min-width:701px){.rw{grid-template-columns:44px minmax(150px,1.5fr) repeat(5,minmax(68px,.7fr)) minmax(110px,1.3fr) 100px;gap:10px;padding:13px 14px}}
+.lbd,.rw.h{max-width:1100px}
+@media(min-width:701px){.rw{grid-template-columns:44px minmax(170px,1.6fr) 130px minmax(140px,1.4fr) 110px;gap:12px;padding:13px 16px}}
 .rw.h span{white-space:normal;line-height:1.3}
 .lbd .rw .nm{min-width:0}
-.lbd .rw .hn,.lbd .rw .hx{white-space:nowrap}
-.lbd .rw .hx{font:700 .9rem var(--m);color:#7f8ca1}
+.lbd .rw .hn{white-space:nowrap}
 .lbd .rw .gm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.86rem}
 
 /* ===== 3 hạng mới: PLATINUM (bạch kim) · ROYAL (cam rực) · SIGNATURE (xanh dương lung linh) ===== */
