@@ -957,3 +957,33 @@ body.uz::after{content:"";position:fixed;inset:-50%;z-index:60;pointer-events:no
 /* hạng 1: vệt sáng dịu hơn để giữ được mảng đen sâu */
 .pd.p1::after{background:linear-gradient(100deg,transparent,rgba(255,255,255,.09),transparent)}
 .pd.p1{background-blend-mode:normal}
+
+
+/* ===== HẠNG 1 v4: KIM CƯƠNG TÁN SẮC (Prismatic Diamond) — xanh băng #00F5FF · tím #2A1B54 · đen #090D16 · viền ánh cầu vồng trắng→cyan→magenta ===== */
+/* huy hiệu: viên kim cương bát giác, vành tán sắc cyan-tím-hồng, tâm tối để số trắng nổi rõ */
+.m1{--cg:radial-gradient(circle at 50% 50%,rgba(6,10,34,.62) 0 24%,transparent 48%),conic-gradient(from 200deg,#FFFFFF,#7DF9FF,#B36BFF,#FF4DE1,#7DF9FF,#FFFFFF);--cl:rgba(0,245,255,.95);--sk:#E0FFFF}
+.m1::before{color:#E0FFFF;text-shadow:0 0 10px #00F5FF,0 0 24px #B400FF,0 0 3px #fff}
+.m1 .mr.a{border-top-color:#FFFFFF;border-bottom-color:#FF00E5;box-shadow:0 0 16px rgba(0,245,255,.75)}
+.m1 .mr.b{border-color:#7DF9FF}
+.m1 .mr.c{background:repeating-conic-gradient(from 0deg,rgba(0,245,255,.65) 0 4deg,transparent 4deg 11deg,rgba(255,0,229,.55) 11deg 15deg,transparent 15deg 22deg)}
+.m1 .mc{animation:mdPrism 2.2s ease-in-out infinite alternate}
+.m1 .mn{color:#fff;text-shadow:0 0 10px #00F5FF,0 1px 2px rgba(0,0,0,.8)}
+@keyframes mdPrism{from{filter:drop-shadow(0 0 8px rgba(0,245,255,.7))}to{filter:drop-shadow(0 0 26px rgba(255,0,229,.9))}}
+/* thẻ: cyan mờ → tím ánh kim → đen sâu; viền holographic; hai lớp hào quang cyan + tím */
+.pd.p1{border-width:3px 2px 0 2px;border-style:solid;border-color:#fff;border-image:linear-gradient(135deg,#FFFFFF 0%,#00F5FF 42%,#FF00E5 100%) 1;
+ background-image:radial-gradient(120% 60% at 50% 0%,rgba(0,240,255,.38),transparent 60%),
+ linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) 43%,rgba(0,245,255,.24) 49%,rgba(255,0,229,.2) 55%,transparent 67%),
+ radial-gradient(circle at 30% 30%,rgba(224,255,255,.22),transparent 20%),
+ radial-gradient(circle at 70% 62%,rgba(255,0,229,.26),transparent 25%),
+ linear-gradient(180deg,rgba(0,240,255,.28) 0%,rgba(42,27,84,.86) 46%,rgba(9,13,22,.97) 100%);
+ box-shadow:0 0 28px rgba(0,245,255,.5),0 0 64px rgba(180,0,255,.25),0 18px 54px -18px rgba(0,245,255,.55),inset 0 1px 0 rgba(255,255,255,.85),inset 0 0 44px rgba(0,245,255,.14);
+ animation:lbFloat 4.5s ease-in-out infinite,pdFoil2 14s ease-in-out infinite alternate,pdPrism 3.6s ease-in-out infinite alternate}
+@keyframes pdPrism{from{box-shadow:0 0 22px rgba(0,245,255,.45),0 0 56px rgba(180,0,255,.2),0 18px 54px -18px rgba(0,245,255,.5),inset 0 1px 0 rgba(255,255,255,.85),inset 0 0 44px rgba(0,245,255,.12)}to{box-shadow:0 0 34px rgba(0,245,255,.6),0 0 78px rgba(200,0,255,.36),0 18px 54px -18px rgba(255,0,229,.45),inset 0 1px 0 rgba(255,255,255,.85),inset 0 0 52px rgba(0,245,255,.2)}}
+.pd.p1::before{background:linear-gradient(180deg,rgba(0,245,255,.22),rgba(180,0,255,.08) 45%,transparent 70%)}
+.pd.p1::after{background:linear-gradient(100deg,transparent,rgba(224,255,255,.12),transparent)}
+/* chữ hạng 1 */
+.pd.elite.p1 .pd-n{background:none;-webkit-text-fill-color:#E0FFFF;color:#E0FFFF;filter:none;text-shadow:0 0 10px rgba(0,245,255,.75),0 2px 10px rgba(0,0,0,.7)}
+.pd.elite.p1 .pd-h i{background:none;-webkit-text-fill-color:#FFFFFF;color:#FFFFFF;filter:none;text-shadow:0 0 12px #00F5FF,0 0 30px rgba(0,245,255,.55)}
+/* PLATINUM giữ nguyên màu bạch kim: chỉ thêm viền tối + quầng trắng để luôn nổi */
+.pd .tg.pt{box-shadow:0 0 0 2px rgba(5,8,18,.92),0 0 18px rgba(255,255,255,.95),0 0 34px rgba(255,255,255,.45),inset 0 0 6px rgba(255,255,255,.9)}
+@media(prefers-reduced-motion:reduce){.pd.p1,.m1 .mc{animation:none!important}}
